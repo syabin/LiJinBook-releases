@@ -1,7 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
+  "versionCode": 3,
+  "versionName": "1.2",
   "url": "https://github.com/syabin/LiJinBook-releases/raw/main/lijinbook-1.2.apk",
-  "notes": "这是测试用的版本信息，用于验证更新提示。",
-  "size": 74205
+  "notes": "支持检查更新、记录列表长按多选导出礼单、系统侧滑返回、全量矢量图标；分类可合并、有数据不可删；户头可新建与改关系。"
 }
